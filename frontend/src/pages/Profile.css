@@ -1,0 +1,125 @@
+/* MAIN CONTAINER */
+.profile-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f9fafc;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TITLE */
+.profile-container h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* SECTION CARD */
+.section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+/* SECTION TITLE */
+.section h2 {
+  margin-bottom: 15px;
+  color: #4a6cf7;
+}
+
+/* INPUTS */
+.section input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.section input:focus {
+  border-color: #4a6cf7;
+  box-shadow: 0 0 5px rgba(74, 108, 247, 0.3);
+}
+
+/* ROW (Education & Skills) */
+.row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.row input {
+  flex: 1;
+}
+
+/* BUTTONS */
+button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 14px;
+}
+
+/* ADD BUTTON */
+.section button {
+  margin-top: 10px;
+  background: #4a6cf7;
+  color: white;
+}
+
+.section button:hover {
+  background: #364fc7;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background: linear-gradient(135deg, #4a6cf7, #6c8cff);
+  color: white;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.save-btn:hover {
+  background: linear-gradient(135deg, #364fc7, #4a6cf7);
+}
+
+/* PROGRESS BAR CONTAINER */
+.progress-bar {
+  width: 100%;
+  height: 10px;
+  background: #e5e7eb;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+/* PROGRESS FILL */
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #4a6cf7, #00c6ff);
+  transition: width 0.3s ease-in-out;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .profile-container {
+    padding: 20px;
+  }
+}

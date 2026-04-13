@@ -1,0 +1,146 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 8%;
+  background: white;
+}
+
+.hero-left {
+  max-width: 500px;
+}
+
+.hero-left h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.hero-right img {
+  width: 450px;
+}
+
+/* Buttons */
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  padding: 12px 26px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  background: #1d4ed8;
+}
+
+.outline-btn {
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  padding: 12px 26px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.outline-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+/* COMPANIES SECTION */
+.companies {
+  text-align: center;
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.logo-container img {
+  height: 65px;              /* Increased size */
+  width: auto;
+  object-fit: contain;
+  opacity: 0.8;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.logo-container img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+.logo-container img {
+  height: 70px;
+  padding: 15px 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.logo-container img:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+/* ROLE SECTION */
+.roles-section {
+  padding: 100px 8%;
+}
+
+.roles-section h2 {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.role-card {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-bottom: 80px;
+}
+
+.role-card img {
+  width: 350px;
+}
+
+.role-text {
+  max-width: 500px;
+}
+
+.role-text p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 30px;
+  background: #0f172a;
+  color: white;
+}

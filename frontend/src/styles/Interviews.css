@@ -1,0 +1,90 @@
+.interviews-container{
+  padding:40px;
+  background:#f4f6fb;
+  min-height:100vh;
+}
+
+.page-title{
+  font-size:26px;
+  font-weight:600;
+  margin-bottom:25px;
+  color:#333;
+}
+
+.table-card{
+  background:white;
+  border-radius:10px;
+  padding:20px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+.interview-table{
+  width:100%;
+  border-collapse:collapse;
+}
+
+.interview-table thead{
+  background:#4a6cf7;
+  color:white;
+}
+
+.interview-table th{
+  padding:14px;
+  text-align:left;
+  font-weight:500;
+}
+
+.interview-table td{
+  padding:14px;
+  border-bottom:1px solid #eee;
+}
+
+.interview-table tr:hover{
+  background:#f8f9ff;
+}
+
+.status-badge{
+  padding:6px 12px;
+  border-radius:20px;
+  font-size:13px;
+  background:#e3f2fd;
+  color:#1976d2;
+  font-weight:500;
+}
+
+.no-data{
+  text-align:center;
+  padding:30px;
+  color:#888;
+}
+
+.status{
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:13px;
+  font-weight:500;
+}
+
+.status.scheduled{
+  background:#e3f2fd;
+  color:#1976d2;
+}
+
+.status.completed{
+  background:#e8f5e9;
+  color:#2e7d32;
+}
+
+.status.rescheduled{
+  background:#fff3cd;
+  color:#856404;
+}
+
+.status.cancelled{
+  background:#fdecea;
+  color:#c62828;
+}
+
+.actions button{
+  margin-right:6px;
+}
